@@ -1,0 +1,7 @@
+print("Welcome to payment calcu- :)")
+bill=int(input("Enter amount of total bill :"))
+tip=int(input("Enter tip percentage :"))
+people=int(input("How many people to split the bill? :"))
+total=((tip+100))/100 *bill
+final=round((total/people) ,2)
+print(f"Each person have to pay: ${final}")
